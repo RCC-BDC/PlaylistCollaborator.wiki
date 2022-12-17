@@ -1,4 +1,4 @@
-# Welcome to the SpotifyApp wiki!
+Welcome to the SpotifyApp wiki!
 
 ## Links
 
