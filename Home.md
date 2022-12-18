@@ -1,6 +1,7 @@
 Welcome to the SpotifyApp wiki!
 
-# Links
+## Authors
 
-- [DB Structure]()
-- [Spotify's Web API](https://developer.spotify.com/documentation/web-api/)
+- [RCC-BDC])(https://github.com/RCC-BDC)
+- [sean51](https://github.com/sean51)
+- [McMumf](https://github.com/McMumf]
